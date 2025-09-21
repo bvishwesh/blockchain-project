@@ -1,0 +1,31 @@
+{
+  "name": "fake-product-detection",
+  "version": "1.0.0",
+  "description": "Blockchain-based fake product detection system",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "node": "npx hardhat node",
+    "deploy-local": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy-contract": "npx hardhat run scripts/deploy.js --network sepolia",
+    "test": "npx hardhat test"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "framer-motion": "^10.16.4",
+    "hardhat-ethernal": "^3.4.0",
+    "hardhat-tracer": "^3.3.0",
+    "jsqr": "^1.4.0",
+    "qrcode": "^1.5.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@vitejs/plugin-react": "^4.1.0",
+    "hardhat": "^2.26.3",
+    "vite": "^4.4.9"
+  }
+}

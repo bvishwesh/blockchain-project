@@ -1,0 +1,18 @@
+{
+  "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "abi": [
+    "constructor()",
+    "event ManufacturerAuthorized(address indexed)",
+    "event ProductRegistered(string indexed,address indexed,uint256)",
+    "event ProductVerified(string indexed,bool,uint256)",
+    "function addProduct(string,string)",
+    "function authorizeManufacturer(address)",
+    "function authorizedManufacturers(address) view returns (bool)",
+    "function getManufacturerProducts(address) view returns (string[])",
+    "function getProduct(string) view returns (string,string,address,uint256,bool)",
+    "function manufacturerProducts(address,uint256) view returns (string)",
+    "function owner() view returns (address)",
+    "function products(string) view returns (string,string,address,uint256,bool)",
+    "function verifyProduct(string) returns (bool)"
+  ]
+}
